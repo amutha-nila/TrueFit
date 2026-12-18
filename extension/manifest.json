@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "TrueFit Companion",
+  "version": "0.1.0",
+  "description": "Send a product page URL to your TrueFit workspace.",
+  "permissions": ["activeTab"],
+  "host_permissions": ["http://localhost:8000/*"],
+  "action": {"default_popup":"popup.html"},
+  "content_scripts": [{"matches":["https://*/*"],"js":["content.js"],"run_at":"document_idle"}]
+}

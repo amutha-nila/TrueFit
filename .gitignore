@@ -1,0 +1,40 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.next/
+dist/
+coverage/
+*.pyc
+.DS_Store
+
+# Environment and secrets
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Local databases and user uploads
+*.sqlite3
+*.db
+backend/.data/
+backend/uploads/
+
+# Test and browser artifacts
+htmlcov/
+.coverage
+playwright-report/
+test-results/
+frontend/playwright-report/
+frontend/test-results/
+
+# Local IDE files
+.vscode/
+.idea/
+
+# TypeScript build cache
+*.tsbuildinfo
